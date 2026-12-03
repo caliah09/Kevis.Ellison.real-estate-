@@ -1,6 +1,15 @@
 {
-  "_howto": "Closed transactions only, and only ones you can point to in the MLS. Each entry: year, address, city, price, and side \u2014 use \"Listed\" when you were the listing agent and \"Represented the buyer\" when you were on the buy side. \"photo\" is optional \u2014 add one and a small thumbnail shows next to the entry; leave it out and the row is just text, exactly as before. The section stays hidden on the site until there is at least one, so an empty list is fine. Five or six recent ones reads better than thirty.",
+  "_howto": "Closed transactions only, and only ones you can point to in the MLS. Each entry: year, address, city, price, and side \u2014 use \"Listed\" when you were the listing agent and \"Represented the buyer\" when you were on the buy side. \"photo\" is optional \u2014 add one and a small thumbnail shows next to the entry; leave it out and the row is just text, exactly as before. The section stays hidden on the site until there is at least one, so an empty list is fine. Newest first. The site shows the six newest and puts the rest behind a \"Show all\" button. Leave \"side\" empty when it is not confirmed.",
   "transactions": [
+    {
+      "year": "2026",
+      "address": "241 Shortleaf Ln",
+      "city": "Harvest, AL",
+      "price": "$384,000",
+      "side": "Represented the buyer",
+      "photo": "images/241-shortleaf-ln-1.webp",
+      "alt": "241 Shortleaf Ln, Harvest, AL \u2014 front exterior"
+    },
     {
       "year": "2026",
       "address": "306 12th Ave NW",
@@ -15,7 +24,7 @@
       "address": "211 13th Ave NW",
       "city": "Decatur, AL",
       "price": "$140,000",
-      "side": "Listed",
+      "side": "Represented the buyer",
       "photo": "images/211-13th-ave-nw-1.webp",
       "alt": "211 13th Ave NW, Decatur, AL \u2014 front exterior"
     },
@@ -23,10 +32,150 @@
       "year": "2026",
       "address": "2716 Lexington Ave SW",
       "city": "Decatur, AL",
-      "price": "$269,000",
-      "side": "Listed",
+      "price": "$265,000",
+      "side": "Represented the buyer",
       "photo": "images/2716-lexington-ave-sw-1-exterior.webp",
       "alt": "2716 Lexington Ave SW, Decatur, AL \u2014 exterior"
+    },
+    {
+      "year": "2026",
+      "address": "2422 Alexandria St SW",
+      "city": "Decatur, AL",
+      "price": "$202,500",
+      "side": ""
+    },
+    {
+      "year": "2026",
+      "address": "1601 12th St SE",
+      "city": "Decatur, AL",
+      "price": "$204,000",
+      "side": ""
+    },
+    {
+      "year": "2025",
+      "address": "383 Section Mountain Rd",
+      "city": "Somerville, AL",
+      "price": "$83,500",
+      "side": ""
+    },
+    {
+      "year": "2025",
+      "address": "914 Madison St",
+      "city": "Tuscumbia, AL",
+      "price": "$42,500",
+      "side": ""
+    },
+    {
+      "year": "2025",
+      "address": "1907 Harrison St",
+      "city": "Decatur, AL",
+      "price": "$154,900",
+      "side": ""
+    },
+    {
+      "year": "2025",
+      "address": "202 Travis Dr",
+      "city": "Hazel Green, AL",
+      "price": "$189,900",
+      "side": "Represented the buyer"
+    },
+    {
+      "year": "2024",
+      "address": "1306 Somerville Rd SE",
+      "city": "Decatur, AL",
+      "price": "$217,000",
+      "side": ""
+    },
+    {
+      "year": "2024",
+      "address": "1911 Harrison St SE",
+      "city": "Decatur, AL",
+      "price": "$166,900",
+      "side": ""
+    },
+    {
+      "year": "2024",
+      "address": "2109 Aretha St",
+      "city": "Athens, AL",
+      "price": "$165,000",
+      "side": ""
+    },
+    {
+      "year": "2024",
+      "address": "1618 Saginaw Ln SW",
+      "city": "Decatur, AL",
+      "price": "$160,000",
+      "side": "Represented the buyer"
+    },
+    {
+      "year": "2024",
+      "address": "1505 17th Ave SW",
+      "city": "Decatur, AL",
+      "price": "$135,000",
+      "side": "Represented the buyer"
+    },
+    {
+      "year": "2023",
+      "address": "1618 Runnymeade Ave",
+      "city": "Decatur, AL",
+      "price": "$192,500",
+      "side": "Represented the buyer"
+    },
+    {
+      "year": "2023",
+      "address": "317 Larkwood Dr SW",
+      "city": "Decatur, AL",
+      "price": "$207,500",
+      "side": ""
+    },
+    {
+      "year": "2023",
+      "address": "13584 Dart Cir",
+      "city": "Athens, AL",
+      "price": "$160,000",
+      "side": "Represented the buyer"
+    },
+    {
+      "year": "2023",
+      "address": "2606 Piccadilly Circus SW",
+      "city": "Decatur, AL",
+      "price": "$292,500",
+      "side": ""
+    },
+    {
+      "year": "2023",
+      "address": "16709 Albert Rd",
+      "city": "Athens, AL",
+      "price": "$153,000",
+      "side": "Represented the buyer"
+    },
+    {
+      "year": "2023",
+      "address": "40279 Alabama Highway 75",
+      "city": "Geraldine, AL",
+      "price": "$130,000",
+      "side": ""
+    },
+    {
+      "year": "2023",
+      "address": "1605 Tower St SE",
+      "city": "Decatur, AL",
+      "price": "$134,900",
+      "side": "Represented the buyer"
+    },
+    {
+      "year": "2023",
+      "address": "1808 Runnymead Ave",
+      "city": "Decatur, AL",
+      "price": "$191,000",
+      "side": "Represented the buyer"
+    },
+    {
+      "year": "2023",
+      "address": "1422 Somerville Rd SE",
+      "city": "Decatur, AL",
+      "price": "$217,000",
+      "side": "Represented the buyer"
     }
   ]
 }

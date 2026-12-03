@@ -371,7 +371,8 @@
         <h2>Recently closed.</h2>
       </div>
       <ol class="ledger reveal" id="ledger"></ol>
-      <p class="ledger-note reveal">Closed transactions with Linda Blue Real Estate, LLC.</p>
+      <button type="button" class="btn btn-ghost ledger-more" id="ledger-more" hidden></button>
+      <p class="ledger-note reveal">Closed sales from Valley MLS records, including sales with Mid City Real Estate before Linda Blue Real Estate, LLC.</p>
     </div>
   </section>
 
@@ -801,6 +802,21 @@
     });
 
     if (!ledger.children.length) { return; }
+
+    // Show the newest few; the rest sit behind a "Show all" button.
+    var SHOW_FIRST = 6;
+    var rows = ledger.children;
+    var moreBtn = document.getElementById("ledger-more");
+    if (moreBtn && rows.length > SHOW_FIRST) {
+      for (var i = SHOW_FIRST; i < rows.length; i++) { rows[i].hidden = true; }
+      moreBtn.textContent = "Show all " + rows.length + " closed sales";
+      moreBtn.hidden = false;
+      moreBtn.addEventListener("click", function () {
+        for (var j = SHOW_FIRST; j < rows.length; j++) { rows[j].hidden = false; }
+        moreBtn.hidden = true;
+      });
+    }
+
     ledgerSection.hidden = false;
     observeReveals(ledgerSection);
   }

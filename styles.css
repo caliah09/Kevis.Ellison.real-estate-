@@ -809,3 +809,5 @@ img { max-width: 100%; display: block; }
 }
 @media (min-width: 820px) { .ledger-side { text-align: right; } }
 .ledger-note { margin-top: 26px; font-size: 0.82rem; color: var(--muted); }
+.ledger-more { margin-top: 32px; }
+.ledger-row[hidden], .ledger-more[hidden] { display: none; }

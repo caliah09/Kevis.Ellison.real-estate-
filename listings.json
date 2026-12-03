@@ -8,7 +8,7 @@
       "status": "For Sale",
       "specs": [
         "4 Beds",
-        "2 Baths",
+        "1.5 Baths",
         "1,850 Sq Ft"
       ],
       "photo": "images/1612-4th-ave-sw-1.webp",
@@ -61,73 +61,7 @@
       "url": "https://www.realtor.com/realestateandhomes-detail/401-11th-Ave-SW_Decatur_AL_35601_M72479-04150"
     },
     {
-      "price": "$105,000",
-      "address": "223 SW 11th Ave",
-      "city": "Decatur, AL",
-      "status": "For Sale",
-      "specs": [
-        "2 Beds",
-        "1 Bath",
-        "950 Sq Ft"
-      ],
-      "url": "https://www.valleymls.com/homes-for-sale/223-SW-11th-Avenue-Decatur-AL-35601-435607623",
-      "photo": "images/223-sw-11th-ave-1-exterior.webp",
-      "alt": "223 SW 11th Ave, Decatur, AL \u2014 front exterior",
-      "gallery": {
-        "title": "More views \u2014 223 SW 11th Ave",
-        "subtitle": "Carport and side yard",
-        "photos": [
-          {
-            "photo": "images/223-sw-11th-ave-2-carport.webp",
-            "caption": "Carport",
-            "alt": "223 SW 11th Ave \u2014 covered carport and driveway"
-          },
-          {
-            "photo": "images/223-sw-11th-ave-3-side.webp",
-            "caption": "Side Yard",
-            "alt": "223 SW 11th Ave \u2014 side elevation and yard"
-          }
-        ]
-      }
-    },
-    {
-      "price": "$235,500",
-      "address": "1511 10th Ave SE",
-      "city": "Decatur, AL",
-      "badge": "Buena Vista Estates",
-      "status": "For Sale",
-      "specs": [
-        "3 Beds",
-        "2 Baths",
-        "1,840 Sq Ft"
-      ],
-      "url": "https://www.realtor.com/realestateandhomes-detail/1511-10th-Ave-SE_Decatur_AL_35601_M75319-74544",
-      "photo": "images/1511-10th-ave-se-exterior.webp?v=2",
-      "alt": "1511 10th Ave SE, Decatur, AL \u2014 front exterior",
-      "gallery": {
-        "title": "More views \u2014 1511 10th Ave SE",
-        "subtitle": "Kitchen & living, detached garage, backyard",
-        "photos": [
-          {
-            "photo": "images/1511-10th-ave-se-kitchen-living.webp",
-            "caption": "Kitchen & Living",
-            "alt": "1511 10th Ave SE \u2014 open kitchen and living room"
-          },
-          {
-            "photo": "images/1511-10th-ave-se-garage.webp",
-            "caption": "Garage",
-            "alt": "1511 10th Ave SE \u2014 detached garage"
-          },
-          {
-            "photo": "images/1511-10th-ave-se-backyard.webp",
-            "caption": "Backyard",
-            "alt": "1511 10th Ave SE \u2014 backyard"
-          }
-        ]
-      }
-    },
-    {
-      "price": "$225,000",
+      "price": "$222,500",
       "address": "605 Trenholm Memorial Dr",
       "city": "Tuscumbia, AL",
       "status": "For Sale",
