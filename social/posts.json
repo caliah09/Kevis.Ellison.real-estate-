@@ -244,6 +244,21 @@
       "extraHashtags": "#HarvestAL",
       "type": "listing",
       "date": "2026-11-27"
+    },
+    {
+      "slug": "sold-1205-thomas-dr",
+      "status": "sold",
+      "photo": "images/1205 thomas dr.png",
+      "photoPosition": "50% 60%",
+      "subtitle": "Another home sold in Decatur, AL",
+      "address": "1205 Thomas Dr SW",
+      "price": "",
+      "specs": "4 bd · 2 ba · 1,787 sq ft",
+      "courtesy": null,
+      "caption": "Full brick, a huge fenced-in backyard and a 0.4 acre lot? Sold. 1205 Thomas Dr SW just closed in Decatur, 4 bed, 2 bath, 1,787 square feet. That's the kind of value that moves fast. Want first look at the next one? Message me and I'll keep you posted before it hits the market.",
+      "extraHashtags": "",
+      "type": "listing",
+      "date": "2026-12-30"
     }
   ]
 }

@@ -168,7 +168,7 @@ function postHtml(p) {
   <div class="agent"><span class="face" style="background-image:url('${fileUrl(a.headshot)}')"></span>
     <div><div class="nm">${esc(a.name)}</div><div class="rl">${esc(a.role)}</div><div class="tel">${esc(a.phone)}</div></div></div>
   <div class="rule${p.courtesy ? ' tall' : ''}"></div>
-  <div class="det"><div class="ad">${esc(p.address)}</div><div class="pr">${esc(p.price)}</div><div class="sp">${esc(p.specs)}</div>${p.courtesy ? `<div class="lc">${esc(p.courtesy)}</div>` : ''}</div>
+  <div class="det"><div class="ad">${esc(p.address)}</div>${p.price ? `<div class="pr">${esc(p.price)}</div>` : ''}<div class="sp">${esc(p.specs)}</div>${p.courtesy ? `<div class="lc">${esc(p.courtesy)}</div>` : ''}</div>
 </div></body></html>`;
 }
 

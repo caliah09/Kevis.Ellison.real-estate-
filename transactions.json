@@ -3,6 +3,15 @@
   "transactions": [
     {
       "year": "2026",
+      "address": "1205 Thomas Dr SW",
+      "city": "Decatur, AL",
+      "price": "",
+      "side": "Listed",
+      "photo": "images/1205 thomas dr.png",
+      "alt": "1205 Thomas Dr SW, Decatur, AL, front exterior"
+    },
+    {
+      "year": "2026",
       "address": "241 Shortleaf Ln",
       "city": "Harvest, AL",
       "price": "$384,000",
